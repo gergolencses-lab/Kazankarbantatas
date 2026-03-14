@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# macOS
+.DS_Store
+.claude/
+
+# Large media & internal docs
+*.mov
+*.mp4
+*.pdf
+Screenshot*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Style guide (internal)
+audi-style-guide.md
